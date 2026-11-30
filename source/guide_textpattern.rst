@@ -33,12 +33,17 @@ Textpattern is maintained by `Team Textpattern <https://textpattern.com/about/co
 Prerequisites
 =============
 
-We're using PHP in the stable version 8.1:
+Check the available PHP versions and ensure a supported version (for example PHP ``8.5``) is active:
 
 ::
 
+ [isabell@stardust ~]$ uberspace tools version list php
+ - 8.2
+ - 8.3
+ - 8.4
+ - 8.5
  [isabell@stardust ~]$ uberspace tools version show php
- Using 'PHP' version: '8.1'
+ Using 'PHP' version: '8.5'
  [isabell@stardust ~]$
 
 .. include:: includes/my-print-defaults.rst
@@ -59,54 +64,46 @@ Installation
  [isabell@stardust isabell]$ rm -r html/
  [isabell@stardust isabell]$
 
-Then download the latest release of Textpattern, extract it, and then rename the extracted folder to ``html``:
-
-.. note:: The link to the latest version can be found at `Textpattern's download page <https://textpattern.com/download>`_.
+Download the latest Textpattern 4.9 release archive from `Textpattern's download page <https://textpattern.com/start>`_, extract it, and rename the extracted directory to ``html`` (replace ``4.9.x`` with the actual version number you downloaded):
 
 ::
 
- [isabell@stardust isabell]$ wget https://textpattern.com/file_download/118/textpattern-4.8.8.zip
- [isabell@stardust isabell]$ unzip textpattern-4.8.8.zip
- […]
-    creating: textpattern-4.8.8/themes/
-   inflating: textpattern-4.8.8/themes/.htaccess
-   inflating: textpattern-4.8.8/.htaccess
- [isabell@stardust isabell]$ mv textpattern-4.8.8 html
+ [isabell@stardust isabell]$ wget https://textpattern.com/file_download/<id>/textpattern-4.9.x.zip
+ [isabell@stardust isabell]$ unzip textpattern-4.9.x.zip
+ [isabell@stardust isabell]$ mv textpattern-4.9.x html
  [isabell@stardust isabell]$
 
-Now point your browser to your uberspace URL or domain and `follow the instructions <https://docs.textpattern.com/setup/installing-the-software>`_.
-
-You will need to enter the following information:
+Now point your browser to your Uberspace URL or domain and `follow the setup instructions <https://docs.textpattern.com/setup/installing-the-software>`_.
 
 Database details
 ----------------
 
-  * MySQL user name: ``isabell``
-  * MySQL password: ``yourMySQLPassword`` (you should know your MySQL :manual_anchor:`credentials <database-mysql.html#login-credentials>` by now)
-  * MySQL server: ``localhost``
-  * MySQL database: your Textpattern database name: we suggest you use an :manual_anchor:`additional <database-mysql.html#additional-databases>` database. For example: ``isabell_textpattern``
-  * Create database?: Let Textpattern create your database for you.
-  * Table prefix (optional): Leave this field blank.
+* MySQL user name: ``isabell``
+* MySQL password: ``yourMySQLPassword`` (you should know your MySQL :manual_anchor:`credentials <database-mysql.html#login-credentials>` by now)
+* MySQL server: ``localhost``
+* MySQL database: your Textpattern database name: we suggest you use an :manual_anchor:`additional <database-mysql.html#additional-databases>` database. For example: ``isabell_textpattern``
+* Create database?: Let Textpattern create your database for you.
+* Table prefix (optional): Leave this field blank.
 
 Create config.php file
 ----------------------
 
-  * Create a new file named config.php within the directory ``/var/www/virtual/$USER/html/textpattern/``. Copy and paste the information provided in the current setup step into the file.
+* Create a new file named ``config.php`` within the directory ``/var/www/virtual/$USER/html/textpattern/``. Copy and paste the information provided in the current setup step into the file.
 
 Create and populate database tables
 -----------------------------------
 
-  * Your full name, your email address, login name, password: up to you...
-  * Site configurations: The setup defaults will suffice for a start. You can change them anytime later when your site design evolves.
+* Your full name, your email address, login name, password: up to you...
+* Site configurations: The setup defaults work well to get started and can be adjusted later.
 
 Go!
 ---
 
-  * The last stage presents you with a confirmation screen that includes a link to the administration login page for your new Textpattern site.
-  * You may need to make some necessary adjustments upon your first login to the back end. Please visit the Diagnostics panel (Admin > Diagnostics) to carry out any necessary corrections. This is perfectly normal, and any warnings or errors can be easily resolved here.
+* The last stage presents you with a confirmation screen that includes a link to the administration login page for your new Textpattern site.
+* You may need to make some necessary adjustments upon your first login to the back end. Please visit the Diagnostics panel (**Admin > Diagnostics**) to carry out any necessary corrections. This is perfectly normal, and any warnings or errors can be easily resolved here.
 
 ----
 
-Tested with Textpattern 4.8.8, Uberspace 7.15.6, PHP 8.1
+Tested with Textpattern 4.9.x, Uberspace 7, PHP 8.5
 
 .. author_list::

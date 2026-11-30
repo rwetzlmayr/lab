@@ -64,13 +64,13 @@ Installation
  [isabell@stardust isabell]$ rm -r html/
  [isabell@stardust isabell]$
 
-Download the latest Textpattern 4.9 release archive from `Textpattern's download page <https://textpattern.com/start>`_, extract it, and rename the extracted directory to ``html`` (replace ``4.9.x`` with the actual version number you downloaded):
+Download the latest Textpattern 4.9 release archive from `Textpattern's download page <https://textpattern.com/start>`_, extract it, and rename the extracted directory to ``html`` (the commands below use ``4.9.3``; replace it with the version number you downloaded):
 
 ::
 
- [isabell@stardust isabell]$ wget https://textpattern.com/file_download/<id>/textpattern-4.9.x.zip
- [isabell@stardust isabell]$ unzip textpattern-4.9.x.zip
- [isabell@stardust isabell]$ mv textpattern-4.9.x html
+ [isabell@stardust isabell]$ wget https://textpattern.com/file_download/133/textpattern-4.9.3.zip
+ [isabell@stardust isabell]$ unzip textpattern-4.9.3.zip
+ [isabell@stardust isabell]$ mv textpattern-4.9.3 html
  [isabell@stardust isabell]$
 
 Now point your browser to your Uberspace URL or domain and `follow the setup instructions <https://docs.textpattern.com/setup/installing-the-software>`_.

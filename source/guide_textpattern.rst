@@ -64,7 +64,7 @@ Installation
  [isabell@stardust isabell]$ rm -r html/
  [isabell@stardust isabell]$
 
-Download the latest Textpattern 4.9 release archive from `Textpattern's download page <https://textpattern.com/start>`_, extract it, and rename the extracted directory to ``html`` (the commands below use ``4.9.3``; replace it with the version number you downloaded):
+Download Textpattern **4.9.3** from `Textpattern's download page <https://textpattern.com/start>`_, extract it, and rename the extracted directory to ``html``. For a newer release, replace ``4.9.3`` in the commands below:
 
 ::
 
@@ -88,19 +88,19 @@ Database details
 Create config.php file
 ----------------------
 
-* Create a new file named ``config.php`` within the directory ``/var/www/virtual/$USER/html/textpattern/``. Copy and paste the information provided in the current setup step into the file.
+* Create ``/var/www/virtual/$USER/html/textpattern/config.php`` and paste the code shown in the setup step.
 
 Create and populate database tables
 -----------------------------------
 
-* Your full name, your email address, login name, password: up to you...
+* Full name, email address, login name and password: choose your own.
 * Site configurations: The setup defaults work well to get started and can be adjusted later.
 
-Go!
----
+Finish setup and log in
+-----------------------
 
 * The last stage presents you with a confirmation screen that includes a link to the administration login page for your new Textpattern site.
-* You may need to make some necessary adjustments upon your first login to the back end. Please visit the Diagnostics panel (**Admin > Diagnostics**) to carry out any necessary corrections. This is perfectly normal, and any warnings or errors can be easily resolved here.
+* After your first login, open **Admin > Diagnostics** and fix any warnings it shows.
 
 ----
 
